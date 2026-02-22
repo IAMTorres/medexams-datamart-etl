@@ -1,0 +1,12 @@
+# Pentaho / Kettle
+*.log
+*.bak
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Sensitive - do not commit
+*.password
